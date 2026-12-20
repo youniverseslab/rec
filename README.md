@@ -48,3 +48,12 @@ En cada subida, GitHub ejecuta `node scripts/comprobar.mjs` (`.github/workflows/
 - `REC.zip` no es basura: es la descarga de la app de Windows que enlaza `windows.html`. Su contenido es el mismo que la carpeta `REC/`.
 - Siguiente paso previsto: que la app de Windows sea un solo `.exe` portable (como Portals y el Programador), compilado por GitHub Actions, y que la web encaje con la estética del Lab.
 
+## Licencia
+
+El código de REC es software libre: puedes usarlo, estudiarlo, modificarlo y compartirlo bajo los términos de la [GNU General Public License, versión 3 o posterior](LICENSE). Si distribuyes una versión modificada, también debe ser software libre bajo la misma licencia y con su código disponible.
+
+Copyright © 2026 YOUNIVERSES. El nombre, el logotipo y la marca YOUNIVERSES no forman parte de la licencia: no se pueden usar sin permiso (por ejemplo, para presentar como oficial una versión modificada).
+
+Lo de terceros conserva su propia licencia:
+
+- `lib/`: fix-webm-duration, con su licencia en esa carpeta.
