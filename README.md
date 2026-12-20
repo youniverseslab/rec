@@ -32,6 +32,7 @@ App de escritorio con atajos globales (`Ctrl+Alt+R`, `Ctrl+Alt+S`), codificació
 index.html, rec.js, rec.css   grabador web (GitHub Pages)
 windows.html                  página de la app de Windows
 assets/                       logo e iconos
+lib/                          fix-webm-duration 1.0.6 (pone la duración a los WebM; copia idéntica a la de jsDelivr, con su licencia)
 REC/                          código de la app de Windows
 REC.zip                       la app lista para descargar
 ```
