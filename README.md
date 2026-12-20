@@ -37,6 +37,10 @@ REC/                          código de la app de Windows
 REC.zip                       la app lista para descargar
 ```
 
+## Comprobación automática
+
+En cada subida, GitHub ejecuta `node scripts/comprobar.mjs` (`.github/workflows/comprobar.yml`). Revisa que el JavaScript no tenga errores de sintaxis (también el de dentro de los HTML), que los JSON se puedan leer y que existan los archivos a los que apuntan los HTML, los CSS, el manifest y la lista del service worker. Si algo falla, la subida sale con una ✗ roja y llega un correo. Se puede lanzar a mano antes de subir. Es el mismo script en todas las apps del Lab que lo usan.
+
 ## Para otro chat o asistente que retome este proyecto
 
 - Web publicada: https://youniverseslab.github.io/rec · repositorio: https://github.com/youniverseslab/rec
