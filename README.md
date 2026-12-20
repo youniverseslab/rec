@@ -39,7 +39,7 @@ REC.zip                       la app lista para descargar
 ## Para otro chat o asistente que retome este proyecto
 
 - Web publicada: https://youniverseslab.github.io/rec · repositorio: https://github.com/youniverseslab/rec
-- Lee también el `CONTEXTO.md` del repositorio privado `youniverseslab/projects` (cómo se trabaja en YOUNIVERSES Lab) y, al terminar, actualiza la ficha de REC en PROjects (estado y siguiente paso).
+- Lee también el `CONTEXTO.md` del repositorio privado `youniverseslab/projects-datos` (cómo se trabaja en YOUNIVERSES Lab) y, al terminar, actualiza la ficha de REC en PROjects (estado y siguiente paso).
 - `REC.zip` no es basura: es la descarga de la app de Windows que enlaza `windows.html`. Su contenido es el mismo que la carpeta `REC/`.
 - Siguiente paso previsto: que la app de Windows sea un solo `.exe` portable (como Portals y el Programador), compilado por GitHub Actions, y que la web encaje con la estética del Lab.
 
